@@ -1,8 +1,8 @@
 class Skillup < Formula
   desc "Inspect and update installed AI agent skills"
   homepage "https://github.com/M1chlCZ/skill-updater"
-  url "https://github.com/M1chlCZ/skill-updater/archive/refs/tags/v0.2.0.tar.gz"
-  sha256 "95e7006b4f57eb105a9a31b265fa1a3b04612a0c12966a62c2d09f09e38bd777"
+  url "https://github.com/M1chlCZ/skill-updater/archive/refs/tags/v0.6.0.tar.gz"
+  sha256 "d79a4706bdb9f93ea6e4d72a5a88dfab1d71eda1afc2dc160ce3c8623e9ca97e"
   license "MIT"
 
   depends_on "go" => :build
